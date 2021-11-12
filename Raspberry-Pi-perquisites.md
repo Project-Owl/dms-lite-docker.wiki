@@ -1,5 +1,6 @@
 How to set up Docker on your raspberry pi. Make sure you have the [latest](https://www.raspberrypi.com/software/) image of Raspbian OS installed on your pi. 
 
+# Docker Install
 **1. Update and Upgrade**
 
 Start by updating and upgrading the system. This ensures you install the latest version of the software.
@@ -22,4 +23,12 @@ Check the version of Docker on your Raspberry Pi by running
 `docker version`
 
 If a docker version is listed you successfully installed docker on your PI
+
+# Sqlite3 install
+
+**1. Install sqlite**
+
+All you need to do to install SQLite is to run the following command.
+
+`sudo apt install sqlite3`
 
